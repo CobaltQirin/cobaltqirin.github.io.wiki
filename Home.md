@@ -1,3 +1,3 @@
 Welcome to the cobaltqirin.github.io wiki!
 
-[Website] https://cobaltqirin.github.io/
+[Website]: https://cobaltqirin.github.io/
